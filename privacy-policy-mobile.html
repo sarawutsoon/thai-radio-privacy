@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="index, follow" />
+<title>นโยบายความเป็นส่วนตัว — วิทยุไทย มือถือ | Privacy Policy</title>
+<meta name="description" content="นโยบายความเป็นส่วนตัวของแอปวิทยุไทย มือถือ (Android) ฉบับภาษาไทยและอังกฤษ สำหรับการตรวจสอบ AppGallery" />
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#ffffff; --ink:#1b2130; --muted:#5b6475;
+    --line:#e3e7ef; --accent:#c2410c; --accent-soft:#fff1e8;
+    --ok:#0f766e; --warn:#92400e; --code:#f2f4f8;
+    --radius:14px; --max:920px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans Thai","Sarabun","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.75; font-size:16px; -webkit-text-size-adjust:100%;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 64px}
+  header.hero{
+    background:linear-gradient(135deg,#1f2937,#111827 55%,#3b1d0c);
+    color:#fff; border-radius:22px; padding:30px 26px; margin-bottom:22px;
+    box-shadow:0 18px 44px rgba(17,24,39,.22);
+  }
+  .badge{
+    display:inline-block; font-size:.78rem; font-weight:700; letter-spacing:.04em;
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
+    color:#ffd8bf; padding:5px 11px; border-radius:999px; margin-bottom:12px;
+  }
+  header.hero h1{margin:0 0 6px; font-size:clamp(1.5rem,2.6vw,2.1rem); line-height:1.3}
+  header.hero p{margin:0; color:#d7dde8; font-size:.95rem}
+  .meta{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:10px 22px; margin-top:18px; padding-top:16px;
+    border-top:1px solid rgba(255,255,255,.14); font-size:.86rem; color:#cfd6e2;
+  }
+  .meta b{color:#fff; font-weight:700}
+  .todo{background:#fff3cd; color:#7a4b00; border:1px dashed #d9a000; border-radius:6px; padding:0 5px; font-weight:700}
+  nav.toc{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:16px 18px; margin-bottom:22px;
+  }
+  nav.toc strong{display:block; margin-bottom:8px; font-size:.9rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  nav.toc ol{margin:0; padding-left:20px; columns:2; column-gap:28px}
+  @media(max-width:620px){nav.toc ol{columns:1}}
+  nav.toc li{margin:4px 0}
+  section.card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:22px 22px 20px; margin-bottom:16px;
+  }
+  section.card > h2{
+    margin:0 0 10px; font-size:1.16rem; line-height:1.4;
+    display:flex; gap:10px; align-items:baseline;
+  }
+  section.card > h2 .num{
+    flex:0 0 auto; font-size:.82rem; font-weight:800; color:var(--accent);
+    background:var(--accent-soft); border-radius:8px; padding:2px 8px;
+  }
+  h3{font-size:1rem; margin:18px 0 6px}
+  p{margin:8px 0}
+  ul,ol{margin:8px 0; padding-left:22px}
+  li{margin:5px 0}
+  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:.92rem}
+  th,td{border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top}
+  th{background:#f8fafc; font-weight:700; white-space:nowrap}
+  code{background:var(--code); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.88em}
+  .callout{
+    border-left:4px solid var(--accent); background:var(--accent-soft);
+    padding:12px 14px; border-radius:0 10px 10px 0; margin:14px 0;
+  }
+  .callout.good{border-left-color:var(--ok); background:#ecfdf5}
+  .callout.warn{border-left-color:var(--warn); background:#fffbeb}
+  .pill{display:inline-block; font-size:.76rem; font-weight:700; padding:2px 8px; border-radius:999px; background:#eef2f7; color:var(--muted); border:1px solid var(--line)}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media(max-width:680px){.grid2{grid-template-columns:1fr}}
+  .mini{font-size:.86rem; color:var(--muted)}
+  .langbar{
+    display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:12px 16px; margin-bottom:22px; font-size:.92rem;
+  }
+  .langbar a{font-weight:700}
+  .rights-box{
+    border:1px solid #bfe8df; background:#f0fdfa; border-radius:12px; padding:14px 16px; margin:12px 0;
+  }
+  .rights-box h3{margin-top:0; color:#0f766e}
+  .btn{
+    display:inline-block; background:var(--accent); color:#fff !important; font-weight:700;
+    padding:10px 18px; border-radius:10px; margin-top:8px;
+  }
+  .btn:hover{text-decoration:none; filter:brightness(1.06)}
+  .divider{height:1px; background:var(--line); margin:26px 0}
+  footer.foot{color:var(--muted); font-size:.86rem; text-align:center; margin-top:26px}
+  @media print{
+    body{background:#fff; font-size:11pt}
+    header.hero{background:#fff; color:#000; box-shadow:none; border:1px solid #ccc}
+    header.hero p,.meta{color:#333}
+    nav.toc,.langbar{display:none}
+    section.card{break-inside:avoid; border-color:#ccc}
+    a{color:#000; text-decoration:underline}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">APP PRIVACY POLICY · นโยบายความเป็นส่วนตัว</span>
+    <h1>วิทยุไทย มือถือ <span style="font-weight:400;opacity:.85">(Thai Radio Mobile)</span></h1>
+    <p>แอปฟังวิทยุออนไลน์สำหรับ Android · แพ็กเกจ <code style="background:rgba(255,255,255,.14);border-color:transparent;color:#fff">com.thairadio.app.mobile</code></p>
+    <div class="meta">
+      <div><b>เวอร์ชันที่ใช้บังคับ:</b> 1.17-mobile (versionCode 18)</div>
+      <div><b>แพลตฟอร์ม:</b> Android</div>
+      <div><b>วันที่มีผล:</b> 1 ธันวาคม 2026</div>
+      <div><b>ปรับปรุงล่าสุด:</b> 1 ธันวาคม 2026</div>
+      <div><b>ผู้ควบคุมข้อมูล:</b> ด.ช.วู๊ดดี้ เกิดมาซุย</div>
+      <div><b>อีเมลติดต่อ:</b> <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a></div>
+    </div>
+  </header>
+
+  <div class="langbar">
+    <span class="pill">เอกสาร 2 ภาษา</span>
+    <a href="#thai">🇹🇭 อ่านฉบับภาษาไทย</a>
+    <a href="#english">🇬🇧 Read English version</a>
+    <a href="data-rights-mobile.html">⚖️ สิทธิของเจ้าของข้อมูล / Data Subject Rights</a>
+  </div>
+
+  <nav class="toc" aria-label="สารบัญ">
+    <strong>สารบัญ</strong>
+    <ol>
+      <li><a href="#thai">บทนำและขอบเขต</a></li>
+      <li><a href="#data">ข้อมูลที่แอปเก็บและใช้ (2.1–2.3)</a></li>
+      <li><a href="#permissions">สิทธิ์การเข้าถึงของแอป</a></li>
+      <li><a href="#thirdparty">บริการภายนอกและผู้รับข้อมูล</a></li>
+      <li><a href="#legal">ฐานทางกฎหมาย (PDPA)</a></li>
+      <li><a href="#transfer">การโอนข้อมูลไปต่างประเทศ</a></li>
+      <li><a href="#retention">ระยะเวลาจัดเก็บ</a></li>
+      <li><a href="#security">ความปลอดภัย</a></li>
+      <li><a href="#children">เด็กและเยาวชน</a></li>
+      <li><a href="#rights">สิทธิของเจ้าของข้อมูล</a></li>
+      <li><a href="#changes">การเปลี่ยนแปลงนโยบาย</a></li>
+      <li><a href="#contact">ติดต่อเรา</a></li>
+      <li><a href="#english">English version</a></li>
+    </ol>
+  </nav>
+
+  <!-- ================= THAI ================= -->
+  <div id="thai"></div>
+
+  <section class="card">
+    <h2><span class="num">1</span> บทนำและขอบเขต</h2>
+    <p>
+      นโยบายความเป็นส่วนตัวฉบับนี้อธิบายว่าแอป <b>“วิทยุไทย มือถือ”</b> (ชื่อแพ็กเกจ
+      <code>com.thairadio.app.mobile</code>, เวอร์ชัน <b>1.17-mobile</b>) เก็บ ใช้ เปิดเผย
+      และคุ้มครองข้อมูลอย่างไร เราให้ความสำคัญกับความเป็นส่วนตัวและออกแบบแอปให้
+      <b>เก็บข้อมูลน้อยที่สุดเท่าที่จำเป็น</b> (data minimisation)
+    </p>
+    <div class="callout good">
+      <b>สรุปสั้น ๆ:</b> แอปนี้ <b>ไม่มีระบบสมัครสมาชิก/ล็อกอิน</b>, <b>ไม่มีโฆษณา</b>,
+      <b>ไม่มี SDK วิเคราะห์พฤติกรรม (analytics)</b> และ <b>ไม่ขายข้อมูลส่วนบุคคล</b>
+      ค่าตั้งค่าและรายการสถานีของคุณจะถูกเก็บไว้ <b>ในเครื่องของคุณเท่านั้น</b>
+      ผู้พัฒนาไม่ได้รับข้อมูลเหล่านี้
+    </div>
+    <p>
+      นโยบายนี้ใช้กับแอปบน <b>Android</b> เท่านั้น และไม่ครอบคลุมเว็บไซต์ บริการ
+      หรือแอปอื่นของบุคคลที่สามที่คุณอาจเข้าถึงผ่านลิงก์หรือสตรีมภายในแอป
+    </p>
+  </section>
+
+  <section class="card" id="data">
+    <h2><span class="num">2</span> ข้อมูลที่แอปเก็บและใช้</h2>
+    <p>แอปแบ่งข้อมูลออกเป็น 2 กลุ่มหลัก ดังนี้</p>
+
+    <h3 id="device">2.1 ข้อมูลที่เก็บไว้ในเครื่องของคุณ (ไม่ส่งถึงผู้พัฒนา)</h3>
+    <p>
+      ข้อมูลต่อไปนี้ถูกบันทึกในพื้นที่จัดเก็บภายในแอป (WebView <code>localStorage</code>)
+      ซึ่งอยู่ใน sandbox ของ Android และ <b>ไม่ถูกส่งไปยังเซิร์ฟเวอร์ของผู้พัฒนา</b>
+    </p>
+    <ul>
+      <li>การตั้งค่าการแสดงผล: ธีม/ชุดสี, ขนาดตัวอักษร ไอคอน ซูม, ตำแหน่งชื่อช่อง, นาฬิกา/วันที่, เอฟเฟกต์พื้นหลังและวิชวลไลเซอร์</li>
+      <li>รายการสถานีโปรด, ช่องลัด 4 ช่อง, สถานีที่คุณเพิ่มเอง และลำดับรายชื่อสถานี</li>
+      <li>คุณภาพเสียงที่เลือก, สถานีล่าสุดที่ฟัง, ระดับเสียงภายในแอป และสถานะการเปิด/ปิดฟีเจอร์ต่าง ๆ</li>
+      <li>ไฟล์สำรองการตั้งค่า (JSON) เมื่อคุณสั่ง <b>Export</b> เอง — ไฟล์จะถูกบันทึกตามตำแหน่งที่คุณเลือกบนเครื่อง</li>
+    </ul>
+    <p class="mini">
+      คุณสามารถลบข้อมูลเหล่านี้ได้ทุกเมื่อด้วยการ “ล้างข้อมูล” (Clear data) ของแอป
+      หรือถอนการติดตั้ง (ดูวิธีที่ <a href="#rights">หัวข้อ 10</a>)
+    </p>
+    <div class="callout">
+      <b>หมายเหตุเรื่องการสำรองข้อมูล Android:</b> หากคุณเปิดใช้การสำรองข้อมูลอัตโนมัติ
+      (Android Backup) ระบบอาจสำรองข้อมูลแอป รวมถึงค่าตั้งค่าใน <code>localStorage</code>
+      ไปยังบัญชี Google ของคุณ ภายใต้นโยบายความเป็นส่วนตัวของ Google
+      โดยผู้พัฒนาแอปไม่สามารถเข้าถึงหรือเรียกดูข้อมูลสำรองนั้นได้
+      คุณสามารถปิดการสำรองข้อมูลได้ในการตั้งค่าระบบ Android
+    </div>
+
+    <h3 id="network">2.2 ข้อมูลที่ส่งผ่านเครือข่ายโดยอัตโนมัติเมื่อใช้งาน</h3>
+    <p>
+      เมื่อคุณเล่นสถานีวิทยุหรือโหลดข้อมูลเพลง/โลโก้ แอปจำเป็นต้องเชื่อมต่ออินเทอร์เน็ต
+      ไปยังเซิร์ฟเวอร์ของผู้ให้บริการสตรีมและผู้ให้บริการข้อมูลภายนอก โดยระบบเครือข่าย
+      จะส่งข้อมูลทางเทคนิคตามปกติ ได้แก่:
+    </p>
+    <ul>
+      <li><b>ที่อยู่ IP</b>, ผู้ให้บริการอินเทอร์เน็ต (ISP) และประเภทเครือข่าย (Wi‑Fi/มือถือ)</li>
+      <li><b>วันที่และเวลา</b>ที่เชื่อมต่อ และ URL/ไฟล์ที่ร้องขอ (เช่น สตรีมของสถานีที่เลือก)</li>
+      <li><b>ข้อมูลอุปกรณ์และระบบปฏิบัติการ</b>โดยทั่วไป (เช่น ชนิดอุปกรณ์, เวอร์ชัน Android, User‑Agent ของ WebView)</li>
+      <li><b>ข้อมูลสถานี/เพลงที่กำลังเล่น</b> เพื่อขอชื่อเพลง ศิลปิน และภาพปกที่ตรงกัน</li>
+    </ul>
+    <div class="callout">
+      ข้อมูลเหล่านี้เป็นสิ่งที่จำเป็นต่อการให้บริการสตรีมมิ่ง และถูกประมวลผลโดย
+      <b>ผู้ให้บริการภายนอก</b>ตามนโยบายความเป็นส่วนตัวของแต่ละราย (ดูหัวข้อ 4)
+      ผู้พัฒนาแอปไม่ได้เก็บข้อมูลเหล่านี้ไว้บนเซิร์ฟเวอร์ของตนเอง
+    </div>
+
+    <h3 id="notcollect">2.3 ข้อมูลที่แอป “ไม่เก็บ” และ “ไม่ขอ”</h3>
+    <div class="grid2">
+      <div>
+        <ul>
+          <li>ไม่มีบัญชีผู้ใช้, ชื่อจริง, อีเมล หรือรหัสผ่าน</li>
+          <li>ไม่ขอตำแหน่งที่ตั้ง (Location/GPS)</li>
+          <li>ไม่ขอสิทธิ์กล้อง (Camera) หรือไมโครโฟน (Microphone)</li>
+          <li>ไม่ขอรายชื่อผู้ติดต่อ, SMS, ประวัติการโทร</li>
+        </ul>
+      </div>
+      <div>
+        <ul>
+          <li>ไม่ขอรูปภาพ/ไฟล์ส่วนตัว ยกเว้นไฟล์ที่คุณเลือกเองตอน Import การตั้งค่า</li>
+          <li>ไม่ใช้ Advertising ID และไม่มีการติดตามข้ามแอป</li>
+          <li>ไม่มีโฆษณา, ไม่มี profiling, ไม่มีการขาย/ให้เช่าข้อมูล</li>
+          <li>ไม่เก็บข้อมูลชีวมาตรหรือข้อมูลอ่อนไหวตามมาตรา 26 PDPA</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="permissions">
+    <h2><span class="num">3</span> สิทธิ์การเข้าถึงของแอป (Permissions)</h2>
+    <p>แอปขอเฉพาะสิทธิ์ที่จำเป็นต่อการเล่นวิทยุเบื้องหลังและการแจ้งเตือนเท่านั้น</p>
+    <table>
+      <thead><tr><th>สิทธิ์</th><th>วัตถุประสงค์</th></tr></thead>
+      <tbody>
+        <tr><td><code>INTERNET</code></td><td>เชื่อมต่อสตรีมเสียงและโหลดข้อมูลเพลง/โลโก้จากผู้ให้บริการ</td></tr>
+        <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>ตรวจสอบสถานะเครือข่ายเพื่อจัดการการเล่นและการเชื่อมต่อ</td></tr>
+        <tr><td><code>WAKE_LOCK</code></td><td>เล่นเพลงต่อเนื่องได้ขณะหน้าจอดับ</td></tr>
+        <tr><td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>เล่นเพลงเบื้องหลังและแสดงปุ่มควบคุมบนแจ้งเตือน</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>แสดงการแจ้งเตือนควบคุมเครื่องเล่น (Android 13 ขึ้นไป)</td></tr>
+      </tbody>
+    </table>
+    <div class="callout good">
+      แอป <b>ไม่ขอสิทธิ์อันตราย</b> เช่น กล้อง ไมโครโฟน ตำแหน่ง รายชื่อผู้ติดต่อ หรือพื้นที่จัดเก็บทั้งหมด
+      และ <b>ไม่มีการบันทึกเสียง</b> — วิชวลไลเซอร์เป็นเอฟเฟกต์ภาพ (UI) เท่านั้น
+    </div>
+  </section>
+
+  <section class="card" id="thirdparty">
+    <h2><span class="num">4</span> บริการภายนอกและผู้รับข้อมูล</h2>
+    <p>
+      เพื่อให้เล่นวิทยุและแสดงข้อมูลเพลงได้ แอปเชื่อมต่อกับบริการภายนอกต่อไปนี้
+      ซึ่งแต่ละรายมีนโยบายความเป็นส่วนตัวของตนเอง:
+    </p>
+    <table>
+      <thead><tr><th>ประเภท / ผู้ให้บริการ</th><th>โดเมนตัวอย่าง</th><th>ข้อมูลที่เกี่ยวข้อง</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>ผู้ให้บริการสตรีมและ CDN ของสถานีวิทยุ</td>
+          <td><code>smartclick.co.th</code>, <code>mcot.net</code>, <code>byteark.com</code>, <code>bugaboo.tv</code>, <code>prd.go.th</code>, <code>plathong.net</code>, <code>chiliradio.app</code> ฯลฯ</td>
+          <td>IP, อุปกรณ์, สตรีมที่ร้องขอ, เวลาเชื่อมต่อ</td>
+        </tr>
+        <tr>
+          <td>ข้อมูลรายชื่อสถานี/โลโก้/ชื่อเพลง</td>
+          <td><code>radio-thai.com</code></td>
+          <td>IP, ข้อมูลสถานีที่ร้องขอ</td>
+        </tr>
+        <tr>
+          <td>ผู้ให้บริการ metadata และภาพปก</td>
+          <td><code>metadata-api.mytuner.mobi</code>, <code>static.mytuner.mobi</code>, <code>onair.atime.live</code>, <code>api.coolism.net</code>, <code>storage.googleapis.com</code></td>
+          <td>IP, รหัสสถานี/ชื่อเพลงที่ร้องขอ, เวลา</td>
+        </tr>
+        <tr>
+          <td>ฟอนต์สำหรับการแสดงผล</td>
+          <td><code>fonts.googleapis.com</code>, <code>fonts.gstatic.com</code> (Google Fonts)</td>
+          <td>IP, User‑Agent, ฟอนต์ที่ร้องขอ</td>
+        </tr>
+        <tr>
+          <td>ระบบ Android Auto / Google Play services (หากคุณใช้)</td>
+          <td>บริการของ Google</td>
+          <td>จัดการโดย Google ตามนโยบายของ Google</td>
+        </tr>
+        <tr>
+          <td>ผู้ให้บริการโฮสติ้งของหน้านโยบายนี้</td>
+          <td>ผู้ให้บริการโฮสติ้งที่ใช้เผยแพร่หน้านี้ (เช่น GitHub Pages, Netlify)</td>
+          <td>IP และ log ของเว็บเซิร์ฟเวอร์ตามปกติ</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="callout">
+      <b>สถานี/แหล่งสแกนที่คุณเพิ่มเอง:</b> หากคุณเพิ่ม URL สตรีมหรือแหล่งรายชื่อสถานีด้วยตัวเอง
+      แอปจะเชื่อมต่อกับเซิร์ฟเวอร์ที่คุณระบุโดยตรง ผู้ให้บริการนั้นจะได้รับข้อมูลทางเทคนิคตามปกติ
+      (เช่น IP, อุปกรณ์, เวลา และ URL ที่ร้องขอ) ภายใต้นโยบายของเจ้าของเซิร์ฟเวอร์นั้น
+      โปรดตรวจสอบแหล่งที่มาที่คุณเชื่อถือก่อนเพิ่ม
+    </div>
+    <div class="callout warn">
+      <b>หมายเหตุเรื่อง HTTP:</b> สถานีวิทยุบางสถานีออกอากาศผ่าน <code>http://</code> (ไม่เข้ารหัส)
+      เพื่อความเข้ากันได้ของสตรีมเสียง แอปจึงเปิดใช้งานการเล่นแบบ cleartext สำหรับเสียงเท่านั้น
+      โดยไม่มีการส่งข้อมูลบัญชีหรือข้อมูลอ่อนไหวผ่านช่องทางดังกล่าว
+    </div>
+    <p class="mini">
+      เราไม่มีสัญญาควบคุมข้อมูลในฐานะผู้ประมวลผลข้อมูลรายย่อยกับทุกผู้ให้บริการ
+      แต่เราเลือกใช้บริการที่ได้รับความนิยมและเปิดเผยนโยบายของตนต่อสาธารณะ
+      คุณสามารถตรวจสอบนโยบายของแต่ละรายได้จากเว็บไซต์ของผู้ให้บริการนั้น
+    </p>
+  </section>
+
+  <section class="card" id="legal">
+    <h2><span class="num">5</span> ฐานทางกฎหมายในการประมวลผล (PDPA)</h2>
+    <p>ภายใต้พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) เราใช้ฐานทางกฎหมายดังนี้</p>
+    <ul>
+      <li><b>ความจำเป็นเพื่อให้บริการตามที่คุณขอ (มาตรา 24(3))</b> — การเชื่อมต่อสตรีมและการแสดงข้อมูลเพลง/โลโก้</li>
+      <li><b>ประโยชน์โดยชอบด้วยกฎหมาย (มาตรา 24(4))</b> — ความปลอดภัย การป้องกันการใช้งานในทางที่ผิด และการดูแลบริการ</li>
+      <li><b>ความยินยอม (มาตรา 19)</b> — เฉพาะในกรณีที่ฟีเจอร์ใดต้องขอความยินยอมอย่างชัดแจ้ง (ถ้ามีในอนาคต)</li>
+    </ul>
+    <p>เราไม่ประมวลผลข้อมูลอ่อนไหวตามมาตรา 26 และไม่ใช้ข้อมูลเพื่อการตลาดหรือการโฆษณา</p>
+  </section>
+
+  <section class="card" id="transfer">
+    <h2><span class="num">6</span> การโอนข้อมูลไปต่างประเทศ</h2>
+    <p>
+      เซิร์ฟเวอร์ของผู้ให้บริการสตรีม ข้อมูลเพลง และฟอนต์อาจตั้งอยู่นอกประเทศไทย
+      การส่งข้อมูลทางเทคนิค เช่น IP address ไปยังเซิร์ฟเวอร์เหล่านี้เป็นสิ่งที่หลีกเลี่ยงไม่ได้
+      ในการเล่นสตรีมมิ่งผ่านอินเทอร์เน็ต
+    </p>
+    <p>
+      เราจะดำเนินการตามมาตรการที่กฎหมายกำหนด (เช่น มาตรฐานสัญญาที่เหมาะสม หรือการประเมินความเพียงพอ)
+      เท่าที่ผู้ให้บริการแต่ละรายประกาศไว้ และจะไม่โอนข้อมูลส่วนบุคคลที่เราเก็บเอง
+      (ซึ่งในทางปฏิบัติคือไม่มีข้อมูลบนเซิร์ฟเวอร์ของผู้พัฒนา)
+    </p>
+  </section>
+
+  <section class="card" id="retention">
+    <h2><span class="num">7</span> ระยะเวลาจัดเก็บข้อมูล</h2>
+    <ul>
+      <li><b>ข้อมูลในเครื่อง:</b> เก็บไว้จนกว่าคุณจะล้างข้อมูลแอป ถอนการติดตั้ง หรือลบด้วยตนเอง</li>
+      <li><b>ข้อมูลที่ผู้ให้บริการภายนอก:</b> เป็นไปตามนโยบายและระยะเวลาของผู้ให้บริการแต่ละราย</li>
+      <li><b>ข้อมูลบนเซิร์ฟเวอร์ของผู้พัฒนา:</b> ไม่มี — แอปไม่มีระบบบัญชีหรือฐานข้อมูลผู้ใช้บนเซิร์ฟเวอร์</li>
+      <li><b>อีเมลที่คุณส่งถึงเรา:</b> เก็บไม่เกิน 1 ปีนับจากวันที่ได้รับ เว้นแต่กฎหมายกำหนดเป็นอย่างอื่น</li>
+    </ul>
+  </section>
+
+  <section class="card" id="security">
+    <h2><span class="num">8</span> ความปลอดภัยของข้อมูล</h2>
+    <ul>
+      <li>ใช้การเชื่อมต่อแบบเข้ารหัส HTTPS เมื่อผู้ให้บริการสตรีม/ข้อมูลรองรับ</li>
+      <li>ข้อมูลตั้งค่าถูกเก็บใน sandbox ภายในแอป และไม่ถูกส่งออกโดยอัตโนมัติ</li>
+      <li>ไม่มีข้อมูลบัญชีหรือข้อมูลการชำระเงินให้ต้องปกป้องภายในแอป</li>
+      <li>แนะนำให้คุณตั้งรหัสล็อกหน้าจอ อัปเดตระบบ Android และติดตั้งแอปจากแหล่งที่เชื่อถือได้</li>
+    </ul>
+    <p class="mini">
+      แม้เราจะใช้มาตรการที่เหมาะสม แต่ไม่มีการส่งข้อมูลผ่านอินเทอร์เน็ตหรือจัดเก็บข้อมูลใด ๆ
+      ที่ปลอดภัย 100% โปรดใช้ความระมัดระวังในการใช้งานบนเครือข่ายสาธารณะ
+    </p>
+  </section>
+
+  <section class="card" id="children">
+    <h2><span class="num">9</span> เด็กและเยาวชน</h2>
+    <p>
+      แอปนี้ไม่ได้มุ่งเป้าไปที่เด็กอายุต่ำกว่า 13 ปี (หรืออายุขั้นต่ำตามกฎหมายท้องถิ่น)
+      และเราไม่เก็บข้อมูลส่วนบุคคลของเด็กโดยเจตนา เนื่องจากแอปไม่มีระบบบัญชี
+      หากคุณเชื่อว่ามีข้อมูลของเด็กที่ถูกรวบรวมไว้โดยไม่เหมาะสม โปรดติดต่อเราเพื่อดำเนินการลบ
+    </p>
+  </section>
+
+  <section class="card" id="rights">
+    <h2><span class="num">10</span> สิทธิของเจ้าของข้อมูล (Data Subject Rights)</h2>
+    <div class="rights-box">
+      <h3>คุณมีสิทธิภายใต้ PDPA ดังนี้</h3>
+      <ol>
+        <li><b>สิทธิเข้าถึงและขอรับสำเนา</b>ข้อมูลส่วนบุคคลของคุณ</li>
+        <li><b>สิทธิแก้ไข</b>ข้อมูลให้ถูกต้องและเป็นปัจจุบัน</li>
+        <li><b>สิทธิลบ</b>ข้อมูล (right to erasure) เมื่อไม่มีความจำเป็นหรือเมื่อถอนความยินยอม</li>
+        <li><b>สิทธิระงับการใช้</b>ข้อมูลชั่วคราว</li>
+        <li><b>สิทธิคัดค้าน</b>การประมวลผลข้อมูล</li>
+        <li><b>สิทธิถอนความยินยอม</b>เมื่อใดก็ได้ (สำหรับการประมวลผลที่อาศัยความยินยอม)</li>
+        <li><b>สิทธิขอโอนย้ายข้อมูล</b> (data portability) ในรูปแบบที่อ่านได้ด้วยเครื่อง</li>
+        <li><b>สิทธิร้องเรียน</b>ต่อสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (PDPC)</li>
+      </ol>
+    </div>
+
+    <h3>วิธีใช้สิทธิ</h3>
+    <p>
+      ส่งอีเมลมาที่ <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a> โดยระบุหัวข้อ
+      <b>“ขอใช้สิทธิ PDPA — วิทยุไทย มือถือ”</b> และระบุสิทธิที่ต้องการใช้
+      เราจะตอบกลับภายใน <b>30 วัน</b>นับจากวันที่ได้รับคำขอ (อาจขอข้อมูลเพิ่มเติมเพื่อยืนยันตัวตน
+      และอาจขยายระยะเวลาตามที่กฎหมายอนุญาต) โดยไม่มีค่าใช้จ่าย
+    </p>
+
+    <h3>ลบข้อมูลในเครื่องด้วยตนเอง (ทำได้ทันที)</h3>
+    <ol>
+      <li>ไปที่ <b>ตั้งค่า (Settings) ของ Android → แอป (Apps) → วิทยุไทย มือถือ</b></li>
+      <li>เลือก <b>พื้นที่จัดเก็บ (Storage) → ล้างข้อมูล (Clear data)</b> หรือ</li>
+      <li><b>ถอนการติดตั้ง (Uninstall)</b> แอป — ข้อมูลในเครื่องจะถูกลบทั้งหมด</li>
+    </ol>
+    <p class="mini">
+      หมายเหตุ: เมนูอาจแตกต่างกันตามรุ่น/ผู้ผลิตอุปกรณ์ — ข้อมูลสถานีที่เพิ่มเองและการตั้งค่าทั้งหมด
+      จะหายไปเมื่อล้างข้อมูล
+    </p>
+
+    <h3>ร้องเรียนหน่วยงานกำกับดูแล</h3>
+    <p>
+      หากคุณเห็นว่าการประมวลผลข้อมูลไม่เป็นไปตามกฎหมาย คุณมีสิทธิร้องเรียนต่อ
+      <b>สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (PDPC)</b>
+      โทรศัพท์ 02‑142‑1033 หรือเว็บไซต์
+      <a href="https://www.pdpc.or.th" target="_blank" rel="noopener noreferrer">www.pdpc.or.th</a>
+    </p>
+    <p>
+      <a class="btn" href="data-rights-mobile.html">เปิดหน้า “สิทธิของเจ้าของข้อมูล” แบบเต็ม →</a>
+    </p>
+  </section>
+
+  <section class="card" id="changes">
+    <h2><span class="num">11</span> การเปลี่ยนแปลงนโยบาย</h2>
+    <p>
+      เราอาจปรับปรุงนโยบายนี้เป็นครั้งคราวเพื่อให้สอดคล้องกับกฎหมายหรือฟีเจอร์ใหม่
+      โดยจะแสดง <b>วันที่มีผล</b>และ <b>วันที่ปรับปรุงล่าสุด</b>ไว้ด้านบนของหน้านี้เสมอ
+      การเปลี่ยนแปลงที่มีนัยสำคัญจะแจ้งผ่านหน้านี้และ/หรือรายละเอียดบนหน้าร้านแอป
+      การใช้งานแอปต่อหลังการเปลี่ยนแปลงถือว่าคุณยอมรับนโยบายฉบับที่ปรับปรุงแล้ว
+    </p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2><span class="num">12</span> ติดต่อเรา</h2>
+    <table>
+      <tbody>
+        <tr><th>ผู้ควบคุมข้อมูล / ผู้พัฒนา</th><td>ด.ช.วู๊ดดี้ เกิดมาซุย</td></tr>
+        <tr><th>ชื่อแอป</th><td>วิทยุไทย มือถือ (Thai Radio Mobile)</td></tr>
+        <tr><th>แพ็กเกจ</th><td><code>com.thairadio.app.mobile</code></td></tr>
+        <tr><th>อีเมล</th><td><a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a></td></tr>
+        <tr><th>เวลาตอบกลับ</th><td>ภายใน 30 วัน</td></tr>
+      </tbody>
+    </table>
+    <p class="mini">
+      หากคุณติดต่อเราทางอีเมล เราจะได้รับที่อยู่อีเมลและเนื้อหาที่คุณส่งมา
+      ใช้เพื่อตอบกลับและดำเนินการตามคำขอของคุณเท่านั้น และเก็บไว้ไม่เกิน 1 ปี
+      เว้นแต่กฎหมายกำหนดให้เก็บนานกว่านั้น เราไม่ใช้ข้อมูลจากการติดต่อเพื่อการตลาด
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ================= ENGLISH ================= -->
+  <div id="english"></div>
+
+  <header class="hero" style="background:linear-gradient(135deg,#0f172a,#1e293b 60%,#0b3b36)">
+    <span class="badge">ENGLISH VERSION</span>
+    <h1>Privacy Policy — Thai Radio Mobile</h1>
+    <p>Android radio streaming app · Package <code style="background:rgba(255,255,255,.14);border-color:transparent;color:#fff">com.thairadio.app.mobile</code></p>
+    <div class="meta">
+      <div><b>Applies to:</b> 1.17-mobile (versionCode 18)</div>
+      <div><b>Platform:</b> Android</div>
+      <div><b>Effective date:</b> 1 December 2026</div>
+      <div><b>Last updated:</b> 1 December 2026</div>
+      <div><b>Data controller:</b> D.Ch. Woody Koedmasui</div>
+      <div><b>Contact email:</b> <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a></div>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">1</span> Introduction and scope</h2>
+    <p>
+      This Privacy Policy explains how <b>Thai Radio Mobile</b> (package <code>com.thairadio.app.mobile</code>,
+      version <b>1.17-mobile</b>) collects, uses, discloses and protects information. The app is built on the
+      principle of <b>data minimisation</b>.
+    </p>
+    <div class="callout good">
+      <b>In short:</b> the app has <b>no account or login</b>, <b>no advertising</b>, <b>no analytics SDK</b>,
+      and <b>does not sell personal data</b>. Your settings and station lists are stored
+      <b>only on your device</b>; the developer does not receive them.
+    </div>
+    <p>This policy applies only to the Android app. It does not cover third-party websites or services you may reach through links or streams.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">2</span> Information the app stores and uses</h2>
+    <h3>2.1 Stored on your device (not sent to the developer)</h3>
+    <ul>
+      <li>Display settings: theme/colours, text/icon/zoom sizes, alignment, clock/date, background and visualiser effects.</li>
+      <li>Favourite stations, the 4 quick-access slots, custom stations you add, and station ordering.</li>
+      <li>Selected audio quality, last played station, in-app volume, and feature toggles.</li>
+      <li>Settings backup (JSON) only when you explicitly use <b>Export</b>; the file is saved where you choose.</li>
+    </ul>
+    <p class="mini">This data is kept in the app’s WebView <code>localStorage</code> sandbox and can be removed at any time by clearing app data or uninstalling the app.</p>
+    <div class="callout">
+      <b>Android Backup note:</b> if you enable Android’s automatic backup, the operating system may back up app data (including <code>localStorage</code> settings) to your Google account under Google’s privacy policy. The developer cannot access that backup. You can disable backup in Android settings.
+    </div>
+
+    <h3>2.2 Technical data transmitted over the network</h3>
+    <p>When you play a station or load song/artwork data, the app connects to third-party streaming and metadata servers. Those networks normally receive:</p>
+    <ul>
+      <li><b>IP address</b>, ISP, and network type (Wi‑Fi/mobile);</li>
+      <li><b>Date/time</b> and requested URLs (e.g., the selected station stream);</li>
+      <li><b>Device and OS information</b> (device type, Android version, WebView User‑Agent);</li>
+      <li><b>Current station/song identifiers</b> used to request matching metadata and artwork.</li>
+    </ul>
+    <div class="callout">This data is inherent to streaming and is processed by the third-party providers under their own privacy policies (see section 4). The developer does not store it on any developer-operated server.</div>
+
+    <h3>2.3 Information the app does NOT collect</h3>
+    <ul>
+      <li>No account, real name, email or password.</li>
+      <li>No location (GPS), camera, microphone, contacts, SMS or call logs.</li>
+      <li>No Advertising ID, no cross-app tracking, no ads, no profiling, no sale/rental of data.</li>
+      <li>No biometric or sensitive data under PDPA section 26.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">3</span> Permissions</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><code>INTERNET</code></td><td>Stream audio and load metadata/artwork.</td></tr>
+        <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Check network status for playback handling.</td></tr>
+        <tr><td><code>WAKE_LOCK</code></td><td>Continue playback while the screen is off.</td></tr>
+        <tr><td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>Background playback and media notification controls.</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show playback controls in notifications (Android 13+).</td></tr>
+      </tbody>
+    </table>
+    <div class="callout good">The app does <b>not</b> request dangerous permissions such as camera, microphone, location, contacts or full storage. <b>No audio is recorded</b>; the visualiser is a visual-only UI effect.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">4</span> Third parties and recipients</h2>
+    <table>
+      <thead><tr><th>Category / provider</th><th>Example domains</th><th>Data involved</th></tr></thead>
+      <tbody>
+        <tr><td>Radio streaming providers and CDNs</td><td><code>smartclick.co.th</code>, <code>mcot.net</code>, <code>byteark.com</code>, <code>bugaboo.tv</code>, <code>prd.go.th</code>, <code>plathong.net</code>, <code>chiliradio.app</code>, etc.</td><td>IP, device, requested stream, connection time</td></tr>
+        <tr><td>Station list / logo / track information</td><td><code>radio-thai.com</code></td><td>IP, requested station data</td></tr>
+        <tr><td>Metadata and artwork providers</td><td><code>metadata-api.mytuner.mobi</code>, <code>static.mytuner.mobi</code>, <code>onair.atime.live</code>, <code>api.coolism.net</code>, <code>storage.googleapis.com</code></td><td>IP, station/song identifiers, time</td></tr>
+        <tr><td>Web fonts</td><td><code>fonts.googleapis.com</code>, <code>fonts.gstatic.com</code> (Google Fonts)</td><td>IP, User‑Agent, requested font</td></tr>
+        <tr><td>Android Auto / Google Play services (if used)</td><td>Google services</td><td>Handled by Google under its policy</td></tr>
+        <tr><td>Hosting provider of this policy page</td><td>The provider used to publish this page (e.g., GitHub Pages, Netlify)</td><td>IP and standard web server logs</td></tr>
+      </tbody>
+    </table>
+    <div class="callout"><b>Custom stations / scan sources:</b> if you add a stream URL or station-list source yourself, the app connects directly to the server you specify. That provider will receive normal technical data (such as IP, device, time and the requested URL) under its own policy. Only add sources you trust.</div>
+    <div class="callout warn"><b>HTTP note:</b> some stations broadcast over <code>http://</code> (unencrypted) for audio compatibility. Cleartext is enabled for audio only; no account or sensitive data is transmitted over it.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">5</span> Legal bases (PDPA)</h2>
+    <ul>
+      <li><b>Contract/necessary for the service (s.24(3))</b> — streaming and displaying track/artwork data.</li>
+      <li><b>Legitimate interests (s.24(4))</b> — security, abuse prevention and service reliability.</li>
+      <li><b>Consent (s.19)</b> — only where a future feature explicitly requires it.</li>
+    </ul>
+    <p>No sensitive data (s.26) is processed and no data is used for marketing or advertising.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">6</span> International transfers</h2>
+    <p>Third-party servers may be located outside Thailand. Transmitting technical data such as your IP address to those servers is unavoidable when streaming over the internet. We rely on the safeguards each provider publishes and do not transfer any developer-held personal data (in practice, none is stored on developer servers).</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">7</span> Retention</h2>
+    <ul>
+      <li><b>On-device data:</b> until you clear app data, uninstall, or delete it manually.</li>
+      <li><b>Third-party data:</b> according to each provider’s own policy and retention periods.</li>
+      <li><b>Developer servers:</b> none — there is no account system or user database.</li>
+      <li><b>Emails you send us:</b> retained for no more than one year from receipt, unless the law requires otherwise.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">8</span> Security</h2>
+    <p>We use HTTPS where providers support it, keep settings inside the Android app sandbox, and store no account or payment data. No method of transmission or storage is 100% secure; please lock your device, keep Android updated, and install apps from trusted sources.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">9</span> Children</h2>
+    <p>The app is not directed to children under 13 (or the minimum age under local law) and does not knowingly collect children’s personal data. Because there is no account system, no profile is created. Contact us if you believe a child’s data has been collected inappropriately.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">10</span> Your rights</h2>
+    <p>Under the Thai PDPA you have the right to: access and obtain a copy; rectify; erase; restrict processing; object; withdraw consent; data portability; and lodge a complaint with the PDPC.</p>
+    <p>To exercise a right, email <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a> with the subject <b>“PDPA Request — Thai Radio Mobile”</b>. We respond within <b>30 days</b> and may ask for identity verification. Requests are free of charge.</p>
+    <p><b>Delete on-device data yourself:</b> Android Settings → Apps → Thai Radio Mobile → Storage → Clear data, or uninstall the app.</p>
+    <p>Complaints: Personal Data Protection Committee (PDPC), phone 02‑142‑1033, <a href="https://www.pdpc.or.th" target="_blank" rel="noopener noreferrer">www.pdpc.or.th</a>.</p>
+    <p><a class="btn" href="data-rights-mobile.html">Open the full Data Subject Rights page →</a></p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">11</span> Changes</h2>
+    <p>We may update this policy from time to time. The effective and last-updated dates are shown at the top of this page. Material changes will be announced on this page and/or in the app store listing. Continued use after changes means you accept the updated policy.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">12</span> Contact</h2>
+    <table>
+      <tbody>
+        <tr><th>Data controller / developer</th><td>D.Ch. Woody Koedmasui</td></tr>
+        <tr><th>App</th><td>Thai Radio Mobile</td></tr>
+        <tr><th>Package</th><td><code>com.thairadio.app.mobile</code></td></tr>
+        <tr><th>Email</th><td><a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a></td></tr>
+        <tr><th>Response time</th><td>Within 30 days</td></tr>
+      </tbody>
+    </table>
+    <p class="mini">
+      If you contact us by email, we receive your email address and the content you send.
+      We use it only to respond and handle your request, and retain it for no more than one year
+      unless the law requires a longer period. We do not use correspondence for marketing.
+    </p>
+  </section>
+
+  <footer class="foot">
+    <p><b>สำหรับนักรีวิว AppGallery / For AppGallery reviewers</b><br>
+      Privacy Policy URL: <code>privacy-policy-mobile.html</code> (หน้านี้)<br>
+      Data Subject Rights URL: <code>data-rights-mobile.html</code></p>
+    <p>© 2026 Thai Radio Mobile · เอกสารนี้เป็นนโยบายความเป็นส่วนตัว ไม่ใช่สัญญาให้บริการ</p>
+  </footer>
+
+</div>
+</body>
+</html>

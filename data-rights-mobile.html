@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="index, follow" />
+<title>สิทธิของเจ้าของข้อมูล — วิทยุไทย มือถือ | Data Subject Rights</title>
+<meta name="description" content="วิธีใช้สิทธิของเจ้าของข้อมูลส่วนบุคคล (PDPA) สำหรับแอปวิทยุไทย มือถือ — Data Subject Rights page for Thai Radio Mobile" />
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#ffffff; --ink:#1b2130; --muted:#5b6475;
+    --line:#e3e7ef; --accent:#c2410c; --accent-soft:#fff1e8;
+    --ok:#0f766e; --radius:14px; --max:900px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans Thai","Sarabun","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.75; font-size:16px; -webkit-text-size-adjust:100%;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 64px}
+  header.hero{
+    background:linear-gradient(135deg,#0f172a,#1e293b 55%,#0b3b36);
+    color:#fff; border-radius:22px; padding:30px 26px; margin-bottom:22px;
+    box-shadow:0 18px 44px rgba(15,23,42,.22);
+  }
+  .badge{display:inline-block; font-size:.78rem; font-weight:700; letter-spacing:.04em;
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
+    color:#bff5ea; padding:5px 11px; border-radius:999px; margin-bottom:12px}
+  header.hero h1{margin:0 0 6px; font-size:clamp(1.45rem,2.5vw,2rem); line-height:1.3}
+  header.hero p{margin:0; color:#d7dde8; font-size:.95rem}
+  .meta{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:10px 22px; margin-top:18px; padding-top:16px;
+    border-top:1px solid rgba(255,255,255,.14); font-size:.86rem; color:#cfd6e2}
+  .meta b{color:#fff}
+  .todo{background:#fff3cd; color:#7a4b00; border:1px dashed #d9a000; border-radius:6px; padding:0 5px; font-weight:700}
+  section.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:22px; margin-bottom:16px}
+  section.card > h2{margin:0 0 10px; font-size:1.14rem; line-height:1.4; display:flex; gap:10px; align-items:baseline}
+  section.card > h2 .num{flex:0 0 auto; font-size:.82rem; font-weight:800; color:var(--accent);
+    background:var(--accent-soft); border-radius:8px; padding:2px 8px}
+  h3{font-size:1rem; margin:18px 0 6px}
+  ul,ol{margin:8px 0; padding-left:22px}
+  li{margin:6px 0}
+  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:.92rem}
+  th,td{border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top}
+  th{background:#f8fafc; font-weight:700; white-space:nowrap}
+  code{background:#f2f4f8; border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.88em}
+  pre{background:#0f172a; color:#e2e8f0; border-radius:12px; padding:16px; overflow:auto;
+    font-size:.86rem; line-height:1.6; white-space:pre-wrap; word-break:break-word}
+  .callout{border-left:4px solid var(--accent); background:var(--accent-soft); padding:12px 14px; border-radius:0 10px 10px 0; margin:14px 0}
+  .callout.good{border-left-color:var(--ok); background:#ecfdf5}
+  .pill{display:inline-block; font-size:.76rem; font-weight:700; padding:2px 8px; border-radius:999px;
+    background:#eef2f7; color:var(--muted); border:1px solid var(--line)}
+  .btn{display:inline-block; background:var(--accent); color:#fff !important; font-weight:700;
+    padding:10px 18px; border-radius:10px; margin-top:8px}
+  .btn:hover{text-decoration:none; filter:brightness(1.06)}
+  .btn.ghost{background:#eef2f7; color:var(--ink) !important; border:1px solid var(--line)}
+  .nav{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px}
+  .mini{font-size:.86rem; color:var(--muted)}
+  .step{display:flex; gap:12px; align-items:flex-start; margin:10px 0}
+  .step .n{flex:0 0 auto; width:26px; height:26px; border-radius:50%; background:var(--accent-soft);
+    color:var(--accent); font-weight:800; display:grid; place-items:center; font-size:.82rem; margin-top:2px}
+  .divider{height:1px; background:var(--line); margin:26px 0}
+  footer.foot{color:var(--muted); font-size:.86rem; text-align:center; margin-top:26px}
+  @media print{
+    body{background:#fff; font-size:11pt}
+    header.hero{background:#fff; color:#000; box-shadow:none; border:1px solid #ccc}
+    header.hero p,.meta{color:#333}
+    .nav{display:none}
+    section.card{break-inside:avoid; border-color:#ccc}
+    pre{background:#f5f5f5; color:#000; border:1px solid #ccc}
+    a{color:#000; text-decoration:underline}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">DATA SUBJECT RIGHTS · สิทธิของเจ้าของข้อมูล</span>
+    <h1>สิทธิของเจ้าของข้อมูลส่วนบุคคล</h1>
+    <p>แอป <b>วิทยุไทย มือถือ</b> (Thai Radio Mobile) · <code style="background:rgba(255,255,255,.14);border-color:transparent;color:#fff">com.thairadio.app.mobile</code></p>
+    <div class="meta">
+      <div><b>เวอร์ชันที่ใช้บังคับ:</b> 1.17-mobile</div>
+      <div><b>ผู้ควบคุมข้อมูล:</b> ด.ช.วู๊ดดี้ เกิดมาซุย</div>
+      <div><b>อีเมลติดต่อ:</b> <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a></div>
+      <div><b>วันที่มีผล:</b> 1 ธันวาคม 2026</div>
+    </div>
+  </header>
+
+  <div class="nav">
+    <a class="btn ghost" href="privacy-policy-mobile.html">← กลับไปหน้านโยบายความเป็นส่วนตัว</a>
+    <a class="btn ghost" href="#english">🇬🇧 English</a>
+  </div>
+
+  <section class="card">
+    <h2><span class="num">1</span> สิทธิของคุณภายใต้ PDPA</h2>
+    <p>
+      ในฐานะเจ้าของข้อมูลส่วนบุคคล คุณมีสิทธิดังต่อไปนี้ตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562
+      (PDPA) และสามารถใช้สิทธิได้โดยไม่เสียค่าใช้จ่าย
+    </p>
+    <table>
+      <thead><tr><th>สิทธิ</th><th>รายละเอียด</th></tr></thead>
+      <tbody>
+        <tr><td><b>เข้าถึง / ขอสำเนา</b></td><td>ขอทราบและขอรับสำเนาข้อมูลส่วนบุคคลของคุณที่เราประมวลผล</td></tr>
+        <tr><td><b>แก้ไข</b></td><td>ขอให้แก้ไขข้อมูลที่ไม่ถูกต้อง ไม่สมบูรณ์ หรือล้าสมัย</td></tr>
+        <tr><td><b>ลบ (Erasure)</b></td><td>ขอให้ลบข้อมูลเมื่อไม่มีความจำเป็นหรือเมื่อถอนความยินยอม</td></tr>
+        <tr><td><b>ระงับการใช้</b></td><td>ขอให้ระงับการประมวลผลข้อมูลชั่วคราว</td></tr>
+        <tr><td><b>คัดค้าน</b></td><td>คัดค้านการประมวลผลข้อมูลในบางกรณี</td></tr>
+        <tr><td><b>ถอนความยินยอม</b></td><td>ถอนความยินยอมเมื่อใดก็ได้ (ผลไม่กระทบการประมวลผลก่อนหน้า)</td></tr>
+        <tr><td><b>โอนย้ายข้อมูล</b></td><td>ขอรับข้อมูลในรูปแบบที่อ่านได้ด้วยเครื่อง (data portability)</td></tr>
+        <tr><td><b>ร้องเรียน</b></td><td>ร้องเรียนต่อสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (PDPC)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">2</span> ข้อมูลที่แอปเก็บ (เพื่อประกอบการยื่นคำขอ)</h2>
+    <ul>
+      <li><b>ในเครื่องของคุณเท่านั้น:</b> การตั้งค่าจอ, สถานีโปรด, ช่องลัด 4 ช่อง, สถานีที่เพิ่มเอง, คุณภาพเสียง, สถานีล่าสุด<br><span class="mini">หากเปิด Android Backup ระบบอาจสำรองข้อมูลแอปไปยังบัญชี Google ของคุณภายใต้นโยบายของ Google — ผู้พัฒนาไม่สามารถเข้าถึงข้อมูลสำรองนั้นได้</span></li>
+      <li><b>บนเซิร์ฟเวอร์ของผู้พัฒนา:</b> ไม่มีระบบบัญชี/ฐานข้อมูลผู้ใช้</li>
+      <li><b>ข้อมูลทางเทคนิค:</b> IP/อุปกรณ์/เวลาที่ส่งไปยังผู้ให้บริการสตรีมและ metadata ภายนอก (ตามนโยบายของผู้ให้บริการนั้น)</li>
+    </ul>
+    <div class="callout good">
+      เนื่องจากแอปไม่มีบัญชีผู้ใช้ คำขอส่วนใหญ่จึงดำเนินการได้ทันทีบนเครื่องของคุณเอง
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">3</span> วิธีลบข้อมูลในเครื่องด้วยตนเอง (ทำได้ทันที)</h2>
+    <div class="step"><div class="n">1</div><div>เปิด <b>ตั้งค่า (Settings)</b> ของ Android</div></div>
+    <div class="step"><div class="n">2</div><div>ไปที่ <b>แอป (Apps)</b> → <b>วิทยุไทย มือถือ</b></div></div>
+    <div class="step"><div class="n">3</div><div>เลือก <b>พื้นที่จัดเก็บ (Storage)</b> → <b>ล้างข้อมูล (Clear data)</b></div></div>
+    <div class="step"><div class="n">4</div><div>หรือเลือก <b>ถอนการติดตั้ง (Uninstall)</b> — ข้อมูลในเครื่องจะถูกลบทั้งหมด</div></div>
+    <p class="mini">เมนูอาจแตกต่างกันตามรุ่น/ผู้ผลิตอุปกรณ์ และการล้างข้อมูลจะทำให้สถานีที่เพิ่มเองและการตั้งค่าทั้งหมดหายไป</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">4</span> วิธียื่นคำขอใช้สิทธิ</h2>
+    <p>
+      ส่งอีเมลถึง <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a> โดยใช้หัวข้อ
+      <b>“ขอใช้สิทธิ PDPA — วิทยุไทย มือถือ”</b> และคัดลอกแบบฟอร์มด้านล่างได้เลย
+    </p>
+    <pre>เรียน ผู้ควบคุมข้อมูลส่วนบุคคล (วิทยุไทย มือถือ)
+
+ข้าพเจ้า [ชื่อ-นามสกุล] ขอใช้สิทธิตาม PDPA ดังนี้:
+[ ] ขอเข้าถึง/ขอสำเนาข้อมูล
+[ ] ขอแก้ไขข้อมูล
+[ ] ขอลบข้อมูล
+[ ] ขอระงับการใช้ข้อมูล
+[ ] ขอคัดค้านการประมวลผล
+[ ] ขอถอนความยินยอม
+[ ] ขอโอนย้ายข้อมูล
+
+รายละเอียดเพิ่มเติม: ..............................................................
+อีเมลติดต่อกลับ: ..............................................................
+วันที่: ......................................................................
+
+ขอแสดงความนับถือ
+[ชื่อ-นามสกุล]</pre>
+    <p>
+      เราจะตอบกลับภายใน <b>30 วัน</b>นับจากวันที่ได้รับคำขอ และอาจขอข้อมูลเพิ่มเติมเพื่อยืนยันตัวตน
+      (เช่น อีเมลที่ใช้ติดต่อ หรือข้อมูลอุปกรณ์) เพื่อความปลอดภัยของเจ้าของข้อมูล
+    </p>
+    <a class="btn" href="mailto:sarawut@thonburi-u.ac.th?subject=%E0%B8%82%E0%B8%AD%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%20PDPA%20%E2%80%94%20%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B8%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%96%E0%B8%B7%E0%B8%AD">เปิดอีเมลขอใช้สิทธิ</a>
+    <p class="mini">ปุ่มนี้จะเปิดแอปอีเมลพร้อมหัวข้อ “ขอใช้สิทธิ PDPA — วิทยุไทย มือถือ” และส่งถึง sarawut@thonburi-u.ac.th</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">5</span> ร้องเรียนต่อหน่วยงานกำกับดูแล</h2>
+    <p>
+      หากคุณเห็นว่าการประมวลผลข้อมูลส่วนบุคคลไม่เป็นไปตามกฎหมาย คุณมีสิทธิร้องเรียนต่อ
+      <b>สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (PDPC)</b>
+    </p>
+    <ul>
+      <li>โทรศัพท์: <b>02‑142‑1033</b></li>
+      <li>เว็บไซต์: <a href="https://www.pdpc.or.th" target="_blank" rel="noopener noreferrer">www.pdpc.or.th</a></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">6</span> ติดต่อเรา</h2>
+    <table>
+      <tbody>
+        <tr><th>ผู้ควบคุมข้อมูล / ผู้พัฒนา</th><td>ด.ช.วู๊ดดี้ เกิดมาซุย</td></tr>
+        <tr><th>แอป</th><td>วิทยุไทย มือถือ (Thai Radio Mobile)</td></tr>
+        <tr><th>แพ็กเกจ</th><td><code>com.thairadio.app.mobile</code></td></tr>
+        <tr><th>อีเมล</th><td><a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a></td></tr>
+        <tr><th>เวลาตอบกลับ</th><td>ภายใน 30 วัน</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="divider"></div>
+
+  <div id="english"></div>
+  <header class="hero" style="background:linear-gradient(135deg,#0f172a,#1e293b 60%,#0b3b36)">
+    <span class="badge">ENGLISH VERSION</span>
+    <h1>Data Subject Rights</h1>
+    <p>Thai Radio Mobile · <code style="background:rgba(255,255,255,.14);border-color:transparent;color:#fff">com.thairadio.app.mobile</code></p>
+    <div class="meta">
+      <div><b>Applies to:</b> 1.17-mobile</div>
+      <div><b>Data controller:</b> D.Ch. Woody Koedmasui</div>
+      <div><b>Contact email:</b> <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a></div>
+      <div><b>Effective date:</b> 1 December 2026</div>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">1</span> Your rights under the PDPA</h2>
+    <p>As a data subject, you have the following rights under Thailand’s Personal Data Protection Act (PDPA), free of charge:</p>
+    <ul>
+      <li><b>Access / copy</b> the personal data we process;</li>
+      <li><b>Rectify</b> inaccurate or incomplete data;</li>
+      <li><b>Erase</b> data when it is no longer necessary or you withdraw consent;</li>
+      <li><b>Restrict</b> processing temporarily;</li>
+      <li><b>Object</b> to processing in certain cases;</li>
+      <li><b>Withdraw consent</b> at any time (without affecting prior processing);</li>
+      <li><b>Data portability</b> in a machine-readable format;</li>
+      <li><b>Lodge a complaint</b> with the PDPC.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">2</span> What the app stores</h2>
+    <ul>
+      <li><b>On your device only:</b> display settings, favourite stations, the 4 quick slots, custom stations, audio quality, last station. If Android Backup is enabled, the OS may back this up to your Google account under Google’s policy; the developer cannot access it.</li>
+      <li><b>On developer servers:</b> none — there is no account system or user database.</li>
+      <li><b>Technical data:</b> IP/device/time sent to third-party streaming and metadata providers under their own policies.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">3</span> Delete on-device data yourself</h2>
+    <ol>
+      <li>Open Android <b>Settings</b>.</li>
+      <li>Go to <b>Apps → Thai Radio Mobile</b>.</li>
+      <li>Choose <b>Storage → Clear data</b>, or</li>
+      <li><b>Uninstall</b> the app to remove all on-device data.</li>
+    </ol>
+    <p class="mini">Menu names vary by device/OEM. Clearing data removes custom stations and all settings.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">4</span> How to submit a request</h2>
+    <p>Email <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a> with the subject <b>“PDPA Request — Thai Radio Mobile”</b> and include the right(s) you wish to exercise plus your contact details. We respond within <b>30 days</b> and may ask for identity verification.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">5</span> Complaints</h2>
+    <p>Personal Data Protection Committee (PDPC), phone <b>02‑142‑1033</b>, <a href="https://www.pdpc.or.th" target="_blank" rel="noopener noreferrer">www.pdpc.or.th</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">6</span> Contact</h2>
+    <p>Data controller / developer: <b>D.Ch. Woody Koedmasui</b><br>
+      App: <b>Thai Radio Mobile</b> (<code>com.thairadio.app.mobile</code>)<br>
+      Email: <a href="mailto:sarawut@thonburi-u.ac.th">sarawut@thonburi-u.ac.th</a> · Response within 30 days.</p>
+    <p><a class="btn" href="privacy-policy-mobile.html">← Back to the full Privacy Policy</a></p>
+  </section>
+
+  <footer class="foot">
+    <p><b>สำหรับนักรีวิว AppGallery / For AppGallery reviewers</b><br>
+      Data Subject Rights URL: <code>data-rights-mobile.html</code> (หน้านี้)<br>
+      Privacy Policy URL: <code>privacy-policy-mobile.html</code></p>
+    <p>© 2026 Thai Radio Mobile · เอกสารนี้เป็นหน้าให้ข้อมูลสิทธิ ไม่ใช่สัญญาให้บริการ</p>
+  </footer>
+
+</div>
+</body>
+</html>
